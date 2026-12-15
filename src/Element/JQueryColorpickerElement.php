@@ -116,7 +116,7 @@ class JQueryColorpickerElement extends FormElementBase {
 
     // Next we determine what the default value for the form element is. This
     // will also be passed to the javascript function.
-    $element['#attached']['drupalSettings']['jqueryColorpicker']['elements'][$element['#id']]['background'] = $jquerycolorpicker_css_fix_path . '/images/colorpicker/select.png';
+    $element['#attached']['drupalSettings']['jqueryColorpicker']['elements'][$element['#id']]['background'] = $jquerycolorpicker_css_fix_path . '/assets/images/colorpicker/' . $background;
 
     return $element;
   }
